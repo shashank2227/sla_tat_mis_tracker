@@ -10,6 +10,11 @@ An automated, 4-sheet **Microsoft Excel MIS Tracker and Executive Scorecard** de
 
 ---
 
+## Dashboard Preview
+
+![L1 Service Desk MIS Scorecard](dashboard_preview.png)
+
+
 ## Workbook Architecture
 
 | Sheet Name | Purpose |
